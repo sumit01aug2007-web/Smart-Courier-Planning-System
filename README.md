@@ -1,4 +1,4 @@
-# Smart Courier Planning System (Python Capstone)
+# Smart Courier Planning System ( Capstone project )
 
 ## Project overview
 
